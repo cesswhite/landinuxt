@@ -146,6 +146,7 @@ export default defineNuxtConfig({
 
   runtimeConfig: {
     public: {
+      cloudflareBeaconToken: 'fbfdeb6a4c5e496f8d676295bcce654e',
       siteUrl: process.env.NUXT_PUBLIC_SITE_URL || 'https://www.landinuxt.com',
     },
   },
